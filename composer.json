@@ -18,7 +18,7 @@
     "require": {
         "php": ">=8.0",
         "nuwave/lighthouse": "^6.0",
-        "laravel/passport": "^12.0",
+        "laravel/passport": "^12.0 || ^13.0",
         "laravel/socialite": "^5.0",
         "lcobucci/jwt": "^5.0"
     },
@@ -27,7 +27,7 @@
         "orchestra/testbench": "^9.0",
         "eduarguz/shift-php-cs": "dev-master",
         "laravel/legacy-factories": "^1.0",
-        "laravel/framework": "^11.0",
+        "laravel/framework": "^11.0 || ^12.0",
         "nesbot/carbon": "^2.62.1"
     },
     "autoload": {
